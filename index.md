@@ -23,6 +23,8 @@ Hi, I'm Haoyu Wang, a data-science student at the University of Macau (CISC7204 
 *Heatmap of runtime×genre sample counts. Zero cells are shown as zero and never imputed — this is why the interaction test is exploratory.*
 
 - **Repository:** https://github.com/Wang725haoyu/data-science-project
+- **Demo video (notebook run, ≤5 min):** https://drive.google.com/file/d/1Kyr3VDPys--HZj6fsMpMrXvetNMhmqes/view?usp=drive_link
+- **Digital story video (≈13 min):** https://drive.google.com/file/d/1wNdU5uz5W5X6FqbWkcNnX1iX7SUVbmzd/view?usp=sharing
 - **Project status:** Completed
 - **My role (team project, Class E — Team 02):** Developer & Visual Analyst — I built and maintained the reproducible notebook, produced all four figures with honest visual design, and exported the evidence tables so every number is traceable.
 
